@@ -1,0 +1,1482 @@
+{
+  "voice": "zh-CN-YunxiNeural",
+  "text": "学Blender还在死磕布线、拓扑、手工雕模型？其实换个思路，让AI干脏活累活，你只管当3D导演。第一种，最常用的AI资产摆盘。先用AI画一张白底参考图，丢进混元3D、Tripo或Meshy，直接出带贴图的GLB模型。导入Blender摆好位置、打上灯光，出图、出片，甚至导出STL做3D打印都行。第二种，动口不动手。Blender底层全支持Python。轻量玩法是让AI写一段脚本，切到Scripting页面粘贴运行，建筑群、展台瞬间生成；进阶直接接Blender MCP，边聊天边实时改光影、调机位。第三种，分镜与概念图神器。不用把模型做细，在Blender里用最简单的方块、圆柱搭出透视、焦段和光影方向，导出白模或深度图，再丢给AI重绘。多机位空间透视稳得一批，直接变写实大片。第四种，快速拍短片。跳过痛苦的手工绑骨和K帧，把AI生成的T-Pose角色传到Mixamo或AccuRIG，一键自动绑骨、套上走路、挥剑动作，导出FBX放回Blender，架好相机就能渲染动画短片。最后记住这套极简导演快捷键就够用：G移动、R旋转、S缩放，小键盘0切相机，F12渲染出图。把Blender当成你的3D摄影棚，点赞收藏，下次直接上手试！",
+  "boundaries": [
+    {
+      "type": "WordBoundary",
+      "offset_s": 0.1,
+      "duration_s": 0.3125,
+      "text": "学"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 0.4125,
+      "duration_s": 0.5625,
+      "text": "Blender"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 1.0875,
+      "duration_s": 0.2125,
+      "text": "还"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 1.3,
+      "duration_s": 0.1,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 1.425,
+      "duration_s": 0.725,
+      "text": "死磕布线"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 2.4,
+      "duration_s": 0.5625,
+      "text": "拓扑"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 3.1625,
+      "duration_s": 0.4375,
+      "text": "手工"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 3.6125,
+      "duration_s": 0.1625,
+      "text": "雕"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 3.775,
+      "duration_s": 0.475,
+      "text": "模型"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 4.8125,
+      "duration_s": 0.3125,
+      "text": "其实"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 5.15,
+      "duration_s": 0.2125,
+      "text": "换"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 5.3625,
+      "duration_s": 0.0625,
+      "text": "个"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 5.4375,
+      "duration_s": 0.4,
+      "text": "思路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 6.1875,
+      "duration_s": 0.3375,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 6.625,
+      "duration_s": 0.625,
+      "text": "AI"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 7.2625,
+      "duration_s": 0.2,
+      "text": "干"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 7.4625,
+      "duration_s": 0.175,
+      "text": "脏"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 7.65,
+      "duration_s": 0.175,
+      "text": "活"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 7.825,
+      "duration_s": 0.45,
+      "text": "累活"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 8.6625,
+      "duration_s": 0.1625,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 8.8375,
+      "duration_s": 0.325,
+      "text": "只管"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 9.175,
+      "duration_s": 0.175,
+      "text": "当"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 9.375,
+      "duration_s": 0.225,
+      "text": "3"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 9.6,
+      "duration_s": 0.1,
+      "text": "D"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 9.7125,
+      "duration_s": 0.3625,
+      "text": "导演"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 10.65,
+      "duration_s": 0.25,
+      "text": "第一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 10.9,
+      "duration_s": 0.2625,
+      "text": "种"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 11.3875,
+      "duration_s": 0.2625,
+      "text": "最"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 11.65,
+      "duration_s": 0.4375,
+      "text": "常用"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 12.0875,
+      "duration_s": 0.25,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 12.4625,
+      "duration_s": 0.6,
+      "text": "AI"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 13.075,
+      "duration_s": 0.3875,
+      "text": "资产"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 13.475,
+      "duration_s": 0.5,
+      "text": "摆盘"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 14.55,
+      "duration_s": 0.2375,
+      "text": "先"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 14.7875,
+      "duration_s": 0.275,
+      "text": "用"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 15.1625,
+      "duration_s": 0.525,
+      "text": "AI"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 15.6875,
+      "duration_s": 0.2125,
+      "text": "画"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 15.9125,
+      "duration_s": 0.1125,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 16.025,
+      "duration_s": 0.1625,
+      "text": "张"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 16.2125,
+      "duration_s": 0.2875,
+      "text": "白底"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 16.5125,
+      "duration_s": 0.2875,
+      "text": "参考"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 16.8,
+      "duration_s": 0.3125,
+      "text": "图"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 17.3625,
+      "duration_s": 0.2,
+      "text": "丢"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 17.5625,
+      "duration_s": 0.1875,
+      "text": "进"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 17.775,
+      "duration_s": 0.3125,
+      "text": "混元"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 18.1,
+      "duration_s": 0.2125,
+      "text": "3"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 18.3125,
+      "duration_s": 0.1875,
+      "text": "D"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 18.875,
+      "duration_s": 0.55,
+      "text": "Tripo"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 19.525,
+      "duration_s": 0.2,
+      "text": "或"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 19.7375,
+      "duration_s": 0.5125,
+      "text": "Meshy"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 20.55,
+      "duration_s": 0.3,
+      "text": "直接"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 20.8625,
+      "duration_s": 0.2125,
+      "text": "出"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 21.1,
+      "duration_s": 0.175,
+      "text": "带"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 21.275,
+      "duration_s": 0.3,
+      "text": "贴图"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 21.575,
+      "duration_s": 0.175,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 21.775,
+      "duration_s": 0.4375,
+      "text": "GLB"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 22.225,
+      "duration_s": 0.4625,
+      "text": "模型"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 23.2625,
+      "duration_s": 0.4625,
+      "text": "导入"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 23.825,
+      "duration_s": 0.5875,
+      "text": "Blender"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 24.5125,
+      "duration_s": 0.1875,
+      "text": "摆"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 24.7,
+      "duration_s": 0.1375,
+      "text": "好"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 24.85,
+      "duration_s": 0.4375,
+      "text": "位置"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 25.4875,
+      "duration_s": 0.3125,
+      "text": "打上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 25.8125,
+      "duration_s": 0.425,
+      "text": "灯光"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 26.4625,
+      "duration_s": 0.5,
+      "text": "出图"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 27.15,
+      "duration_s": 0.475,
+      "text": "出片"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 27.8625,
+      "duration_s": 0.375,
+      "text": "甚至"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 28.25,
+      "duration_s": 0.45,
+      "text": "导出"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 28.8,
+      "duration_s": 0.65,
+      "text": "STL"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 29.4625,
+      "duration_s": 0.225,
+      "text": "做"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 29.7,
+      "duration_s": 0.2625,
+      "text": "3"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 29.9625,
+      "duration_s": 0.1,
+      "text": "D"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 30.075,
+      "duration_s": 0.3875,
+      "text": "打印"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 30.5625,
+      "duration_s": 0.1875,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 30.75,
+      "duration_s": 0.3,
+      "text": "行"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 31.6125,
+      "duration_s": 0.2875,
+      "text": "第二"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 31.9,
+      "duration_s": 0.2375,
+      "text": "种"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 32.425,
+      "duration_s": 0.3625,
+      "text": "动口"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 32.8125,
+      "duration_s": 0.0875,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 32.9,
+      "duration_s": 0.4125,
+      "text": "动手"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 33.875,
+      "duration_s": 0.475,
+      "text": "Blender"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 34.3625,
+      "duration_s": 0.4375,
+      "text": "底层"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 34.825,
+      "duration_s": 0.3125,
+      "text": "全"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 35.1375,
+      "duration_s": 0.4875,
+      "text": "支持"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 35.7375,
+      "duration_s": 0.575,
+      "text": "Python"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 36.8875,
+      "duration_s": 0.35,
+      "text": "轻量"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 37.25,
+      "duration_s": 0.4375,
+      "text": "玩法"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 37.7875,
+      "duration_s": 0.225,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 38.0125,
+      "duration_s": 0.225,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 38.35,
+      "duration_s": 0.55,
+      "text": "AI"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 38.9125,
+      "duration_s": 0.1625,
+      "text": "写"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 39.075,
+      "duration_s": 0.2,
+      "text": "一段"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 39.2875,
+      "duration_s": 0.3875,
+      "text": "脚本"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 39.85,
+      "duration_s": 0.475,
+      "text": "切到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 40.425,
+      "duration_s": 0.6,
+      "text": "Scripting"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 41.0375,
+      "duration_s": 0.3625,
+      "text": "页面"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 41.425,
+      "duration_s": 0.325,
+      "text": "粘贴"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 41.7625,
+      "duration_s": 0.5,
+      "text": "运行"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 42.4625,
+      "duration_s": 0.7,
+      "text": "建筑群"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 43.35,
+      "duration_s": 0.425,
+      "text": "展台"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 43.8,
+      "duration_s": 0.375,
+      "text": "瞬间"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 44.1875,
+      "duration_s": 0.5,
+      "text": "生成"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 44.95,
+      "duration_s": 0.4625,
+      "text": "进阶"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 45.4375,
+      "duration_s": 0.275,
+      "text": "直接"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 45.725,
+      "duration_s": 0.225,
+      "text": "接"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 45.95,
+      "duration_s": 0.4375,
+      "text": "Blender"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 46.4,
+      "duration_s": 0.625,
+      "text": "MCP"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 47.3,
+      "duration_s": 0.1625,
+      "text": "边"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 47.4625,
+      "duration_s": 0.125,
+      "text": "聊"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 47.6,
+      "duration_s": 0.4125,
+      "text": "天边"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 48.125,
+      "duration_s": 0.4625,
+      "text": "实时"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 48.5875,
+      "duration_s": 0.125,
+      "text": "改"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 48.725,
+      "duration_s": 0.3875,
+      "text": "光影"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 49.2875,
+      "duration_s": 0.225,
+      "text": "调"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 49.5125,
+      "duration_s": 0.3125,
+      "text": "机位"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 50.3875,
+      "duration_s": 0.375,
+      "text": "第三"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 50.7625,
+      "duration_s": 0.2625,
+      "text": "种"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 51.275,
+      "duration_s": 0.475,
+      "text": "分镜"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 51.775,
+      "duration_s": 0.1,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 51.8875,
+      "duration_s": 0.3625,
+      "text": "概念"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 52.2625,
+      "duration_s": 0.625,
+      "text": "图神器"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 53.4625,
+      "duration_s": 0.275,
+      "text": "不用"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 53.75,
+      "duration_s": 0.1375,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 53.8875,
+      "duration_s": 0.3125,
+      "text": "模型"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 54.2125,
+      "duration_s": 0.125,
+      "text": "做"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 54.3375,
+      "duration_s": 0.3,
+      "text": "细"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 54.8375,
+      "duration_s": 0.2,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 55.0625,
+      "duration_s": 0.3875,
+      "text": "Blender"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 55.45,
+      "duration_s": 0.2375,
+      "text": "里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 55.7875,
+      "duration_s": 0.2125,
+      "text": "用"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 56.0125,
+      "duration_s": 0.225,
+      "text": "最"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 56.2375,
+      "duration_s": 0.275,
+      "text": "简单"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 56.5125,
+      "duration_s": 0.0625,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 56.5875,
+      "duration_s": 0.4375,
+      "text": "方块"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 57.35,
+      "duration_s": 0.5125,
+      "text": "圆柱"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 57.9625,
+      "duration_s": 0.3125,
+      "text": "搭出"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 58.2875,
+      "duration_s": 0.475,
+      "text": "透视"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 59.0125,
+      "duration_s": 0.6,
+      "text": "焦段"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 59.725,
+      "duration_s": 0.1875,
+      "text": "和"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 59.925,
+      "duration_s": 0.325,
+      "text": "光影"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 60.2625,
+      "duration_s": 0.425,
+      "text": "方向"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 60.9875,
+      "duration_s": 0.4,
+      "text": "导出"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 61.4,
+      "duration_s": 0.425,
+      "text": "白模"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 61.85,
+      "duration_s": 0.15,
+      "text": "或"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 62.0,
+      "duration_s": 0.6375,
+      "text": "深度图"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 62.8625,
+      "duration_s": 0.2,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 63.0625,
+      "duration_s": 0.1625,
+      "text": "丢"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 63.225,
+      "duration_s": 0.25,
+      "text": "给"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 63.5875,
+      "duration_s": 0.475,
+      "text": "AI"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 64.075,
+      "duration_s": 0.4125,
+      "text": "重绘"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 65.0625,
+      "duration_s": 0.225,
+      "text": "多"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 65.2875,
+      "duration_s": 0.2375,
+      "text": "机位"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 65.5375,
+      "duration_s": 0.35,
+      "text": "空间"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 65.9,
+      "duration_s": 0.3125,
+      "text": "透视"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 66.2375,
+      "duration_s": 0.125,
+      "text": "稳"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 66.3625,
+      "duration_s": 0.075,
+      "text": "得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 66.45,
+      "duration_s": 0.4375,
+      "text": "一批"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 67.075,
+      "duration_s": 0.3625,
+      "text": "直接"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 67.45,
+      "duration_s": 0.15,
+      "text": "变"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 67.625,
+      "duration_s": 0.3125,
+      "text": "写实"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 67.95,
+      "duration_s": 0.4375,
+      "text": "大片"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 68.9625,
+      "duration_s": 0.3625,
+      "text": "第四"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 69.325,
+      "duration_s": 0.2625,
+      "text": "种"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 69.8875,
+      "duration_s": 0.4625,
+      "text": "快速"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 70.3625,
+      "duration_s": 0.6,
+      "text": "拍短片"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 71.5375,
+      "duration_s": 0.25,
+      "text": "跳"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 71.7875,
+      "duration_s": 0.1625,
+      "text": "过"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 71.975,
+      "duration_s": 0.3,
+      "text": "痛苦"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 72.275,
+      "duration_s": 0.125,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 72.425,
+      "duration_s": 0.3375,
+      "text": "手工"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 72.775,
+      "duration_s": 0.35,
+      "text": "绑骨"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 73.15,
+      "duration_s": 0.125,
+      "text": "和"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 73.2875,
+      "duration_s": 0.2,
+      "text": "K"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 73.4875,
+      "duration_s": 0.2625,
+      "text": "帧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 74.075,
+      "duration_s": 0.175,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 74.2625,
+      "duration_s": 0.375,
+      "text": "AI"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 74.65,
+      "duration_s": 0.3125,
+      "text": "生成"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 74.9625,
+      "duration_s": 0.25,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 75.325,
+      "duration_s": 0.475,
+      "text": "T-Pose"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 75.8125,
+      "duration_s": 0.45,
+      "text": "角色"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 76.375,
+      "duration_s": 0.4625,
+      "text": "传到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 76.8375,
+      "duration_s": 0.6125,
+      "text": "Mixamo"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 77.55,
+      "duration_s": 0.225,
+      "text": "或"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 77.7875,
+      "duration_s": 0.975,
+      "text": "AccuRIG"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 78.975,
+      "duration_s": 0.15,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 79.125,
+      "duration_s": 0.175,
+      "text": "键"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 79.325,
+      "duration_s": 0.2875,
+      "text": "自动"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 79.625,
+      "duration_s": 0.3875,
+      "text": "绑骨"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 80.1875,
+      "duration_s": 0.225,
+      "text": "套"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 80.4125,
+      "duration_s": 0.175,
+      "text": "上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 80.6,
+      "duration_s": 0.35,
+      "text": "走路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 81.225,
+      "duration_s": 0.2625,
+      "text": "挥"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 81.4875,
+      "duration_s": 0.125,
+      "text": "剑"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 81.625,
+      "duration_s": 0.425,
+      "text": "动作"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 82.225,
+      "duration_s": 0.4625,
+      "text": "导出"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 82.7875,
+      "duration_s": 0.6625,
+      "text": "FBX"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 83.4625,
+      "duration_s": 0.175,
+      "text": "放"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 83.6375,
+      "duration_s": 0.2875,
+      "text": "回"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 84.0125,
+      "duration_s": 0.55,
+      "text": "Blender"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 84.7625,
+      "duration_s": 0.2125,
+      "text": "架"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 84.9875,
+      "duration_s": 0.125,
+      "text": "好"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 85.1125,
+      "duration_s": 0.475,
+      "text": "相机"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 85.6875,
+      "duration_s": 0.175,
+      "text": "就"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 85.8625,
+      "duration_s": 0.1125,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 85.9875,
+      "duration_s": 0.2875,
+      "text": "渲染"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 86.3,
+      "duration_s": 0.25,
+      "text": "动画"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 86.5625,
+      "duration_s": 0.4,
+      "text": "短片"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 87.5375,
+      "duration_s": 0.3,
+      "text": "最后"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 87.85,
+      "duration_s": 0.4625,
+      "text": "记住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 88.425,
+      "duration_s": 0.25,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 88.675,
+      "duration_s": 0.25,
+      "text": "套"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 88.95,
+      "duration_s": 0.175,
+      "text": "极"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 89.125,
+      "duration_s": 0.15,
+      "text": "简"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 89.2875,
+      "duration_s": 0.3625,
+      "text": "导演"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 89.675,
+      "duration_s": 0.575,
+      "text": "快捷键"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 90.25,
+      "duration_s": 0.1,
+      "text": "就"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 90.3625,
+      "duration_s": 0.4125,
+      "text": "够用"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 91.0,
+      "duration_s": 0.2625,
+      "text": "G"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 91.275,
+      "duration_s": 0.3375,
+      "text": "移动"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 91.925,
+      "duration_s": 0.3375,
+      "text": "R"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 92.275,
+      "duration_s": 0.525,
+      "text": "旋转"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 93.125,
+      "duration_s": 0.25,
+      "text": "S"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 93.3875,
+      "duration_s": 0.4875,
+      "text": "缩放"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 94.1625,
+      "duration_s": 0.3,
+      "text": "小"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 94.4625,
+      "duration_s": 0.4125,
+      "text": "键盘"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 94.9,
+      "duration_s": 0.175,
+      "text": "0"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 95.075,
+      "duration_s": 0.1625,
+      "text": "切"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 95.2375,
+      "duration_s": 0.4625,
+      "text": "相机"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 95.9625,
+      "duration_s": 0.275,
+      "text": "F"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 96.2375,
+      "duration_s": 0.3375,
+      "text": "12"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 96.6,
+      "duration_s": 0.3125,
+      "text": "渲染"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 96.925,
+      "duration_s": 0.425,
+      "text": "出图"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 97.925,
+      "duration_s": 0.225,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 98.175,
+      "duration_s": 0.575,
+      "text": "Blender"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 98.85,
+      "duration_s": 0.2875,
+      "text": "当成"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 99.15,
+      "duration_s": 0.0875,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 99.2375,
+      "duration_s": 0.0875,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 99.3375,
+      "duration_s": 0.2375,
+      "text": "3"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 99.575,
+      "duration_s": 0.1,
+      "text": "D"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 99.6875,
+      "duration_s": 0.6125,
+      "text": "摄影棚"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 100.5,
+      "duration_s": 0.375,
+      "text": "点赞"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 100.8875,
+      "duration_s": 0.5625,
+      "text": "收藏"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 101.65,
+      "duration_s": 0.4625,
+      "text": "下次"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 102.1375,
+      "duration_s": 0.3,
+      "text": "直接"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 102.45,
+      "duration_s": 0.35,
+      "text": "上手"
+    },
+    {
+      "type": "WordBoundary",
+      "offset_s": 102.8,
+      "duration_s": 0.275,
+      "text": "试"
+    }
+  ]
+}

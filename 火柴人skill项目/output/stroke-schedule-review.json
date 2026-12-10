@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "stroke_count": 163,
+  "scene_count": 6,
+  "peak_simultaneous_writing": 1,
+  "overlap_seconds_per_scene_summed": 0,
+  "overlap_intervals": [],
+  "scope": "Declared real-path writing intervals only; no rendered-video, drag or perceptual-rhythm approval.",
+  "input": "/Users/Admin/Documents/ChatGPT/文艺创作/2026-12-10_AI辅助Blender火柴人科普/output/strokes.json"
+}
